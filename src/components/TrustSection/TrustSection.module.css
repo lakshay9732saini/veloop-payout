@@ -1,0 +1,93 @@
+.wrapper { display:flex; flex-direction:column; gap:0.5rem; }
+
+.trustCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.1rem;
+}
+
+.trustTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  margin-bottom: 0.8rem;
+}
+
+.trustGrid { display:grid; grid-template-columns:1fr 1fr; gap:0.5rem; }
+
+.trustItem {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  background: rgba(124,58,237,0.07);
+  border: 1px solid rgba(124,58,237,0.12);
+  border-radius: 8px;
+  padding: 0.4rem 0.6rem;
+}
+.trustItem svg { color: var(--violet-400); flex-shrink:0; }
+
+.accordionTrigger {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  width: 100%;
+  cursor: pointer;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-family: inherit;
+  text-align: left;
+  transition: all var(--transition);
+}
+.accordionTrigger:hover { background:var(--bg-card-hover); color:#fff; }
+.accordionTrigger span  { flex:1; }
+
+.chevron       { transition:transform 0.25s; flex-shrink:0; }
+.chevronOpen   { transform:rotate(180deg); color:var(--violet-400); }
+
+.checklistBody {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1rem;
+  animation: expand 0.18s ease;
+}
+@keyframes expand { from{opacity:0;transform:translateY(-5px)} to{opacity:1;transform:translateY(0)} }
+
+.checklist { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:0.5rem; }
+
+.checklistItem {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.checkNum {
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  background: rgba(124,58,237,0.2);
+  color: var(--violet-400);
+  font-size: 0.62rem;
+  font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  .trustGrid { grid-template-columns:1fr; }
+}

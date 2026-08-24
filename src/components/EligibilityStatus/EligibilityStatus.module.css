@@ -1,0 +1,36 @@
+.banner {
+  border-radius: var(--radius-md);
+  padding: 0.8rem 1rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  border: 1px solid transparent;
+  font-size: 0.83rem;
+  line-height: 1.55;
+}
+
+.icon { flex-shrink: 0; margin-top: 1px; display: flex; align-items: center; }
+.text { flex: 1; }
+.text strong { font-weight: 800; }
+.infoTip { flex-shrink: 0; color: var(--text-faint); cursor: default; margin-top: 2px; display:flex; align-items:center; }
+
+.green {
+  background: rgba(52,211,153,0.08);
+  border-color: rgba(52,211,153,0.25);
+}
+.green .text { color: rgba(52,211,153,0.9); }
+.green .icon { color: #34d399; }
+
+.red {
+  background: rgba(239,68,68,0.08);
+  border-color: rgba(239,68,68,0.22);
+}
+.red .text { color: rgba(248,113,113,0.9); }
+.red .icon { color: #f87171; }
+
+.amber {
+  background: rgba(245,158,11,0.08);
+  border-color: rgba(245,158,11,0.22);
+}
+.amber .text { color: rgba(245,158,11,0.9); }
+.amber .icon { color: #f59e0b; }
